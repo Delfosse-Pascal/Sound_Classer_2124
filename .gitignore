@@ -1,0 +1,55 @@
+# publication-github : liste blanche
+# Seuls les fichiers texte de la racine et des sous-dossiers directs sont versionnés.
+# Médias, polices, curseurs, exécutables… restent sur le disque et sur filedn.eu.
+*
+!*/
+# Profondeur : tout dossier de niveau 2 ou plus est ignoré
+/*/*/
+!.gitignore
+!*.html
+!*.htm
+!*.css
+!*.js
+!*.json
+!*.md
+!*.txt
+!*.bat
+!*.ps1
+!*.py
+!*.xml
+Thumbs.db
+desktop.ini
+# Fichiers exclus à la main (exclusions.txt)
+/archives/bruitages_avr04.html
+/archives/bruitages_avril05.html
+/archives/bruitages_dec03.html
+/archives/bruitages_dec04.html
+/archives/bruitages_fev04.html
+/archives/bruitages_fev05.html
+/archives/bruitages_jan04.html
+/archives/bruitages_jan05.html
+/archives/bruitages_juil04.html
+/archives/bruitages_juin04.html
+/archives/bruitages_mai04.html
+/archives/bruitages_mars04.html
+/archives/bruitages_mars05.html
+/archives/bruitages_nov03.html
+/archives/bruitages_nov04.html
+/archives/bruitages_oct04.html
+/archives/bruitages_sept04.html
+/Blogbeug/MesstoGuru.php.htm
+/demande_mail/contact.php.htm
+/sound001/djingle.html
+/sound001/index.html
+/sound001/montages_musique.html
+/sound001/montages_sono.html
+/sound001/montage_sonore.html
+/sound001/sonorisation.html
+/sound001/sound.html
+/sound001/sound_002.html
+/sound001/sound_003.html
+/sound001/sound_004.html
+/sound001/sound_005.html
+/sound001/sound_006.html
+/sound001/sound_007.html
+/sound001/sound_008.html

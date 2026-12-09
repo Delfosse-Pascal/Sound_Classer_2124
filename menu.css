@@ -1,0 +1,196 @@
+ul {margin : 0 0 0 23px; padding : 0 ; list-style : none ;  height :33px ;}
+html>body ul{margin : 0 0 0 33px;}  
+
+li {float : left ;  margin : 0 0 0 10px; padding : 0; }
+
+a.index {
+width : 88px; 
+display : block; 
+height : 33px;
+color : #fff; 
+text-decoration : none;
+
+background-color : #efc200 ;
+text-align : center;
+background: url(menu/index.jpg);
+ background-position : 0 33px}
+
+
+a.index:hover {
+color : #000; 
+text-decoration : none ; 
+background-color : #efc200;
+background-image : url(menu/index.jpg); 
+background-position : 0  33px ;}
+
+a.index_in {
+width : 88px; 
+display : block; 
+height : 33px;
+color : #fff; 
+text-decoration : none;
+
+background-color : #efc200 ;
+text-align : center;
+background: url(menu/index.jpg);
+ background-position : 0  0}
+
+
+a.index_in:hover {
+color : #000; 
+text-decoration : none ; 
+background-color : #efc200;
+background-image : url(menu/index.jpg); 
+background-position : 0  33px ;}
+
+a.bruitages {
+width : 97px; 
+display : block;
+ height : 33px;
+background-color : transparent ;
+background: url(menu/bruitages.jpg);
+ background-position : 0 0}
+
+
+a.bruitages:hover {
+color : #000; 
+text-decoration : none ; 
+background-color : #efc200;
+background-image : url(menu/bruitages.jpg); 
+background-position : 0  33px ;}
+
+a.bruitages_in {
+width : 97px; 
+display : block;
+ height : 33px;
+background-color : transparent ;
+background: url(menu/bruitages.jpg);
+ background-position : 0   33px}
+
+
+a.bruitages_in:hover {
+color : #000; 
+text-decoration : none ; 
+background-color : #efc200;
+background-image : url(menu/bruitages.jpg); 
+background-position : 0  33px ;}
+
+
+a.contact {
+width : 88px; 
+display : block; 
+height : 33px;
+color : #000; 
+background-color : #efc200 ;
+background: url(menu/contact.jpg); 
+background-position : 0 0}
+
+a.contact:hover {
+
+background-color : #efc200;
+background-image : url(menu/contact.jpg); 
+background-position : 0  33px ;}
+
+
+a.contact_in {
+width : 88px; 
+display : block; 
+height : 33px;
+color : #000; 
+background-color : #efc200 ;
+background: url(menu/contact.jpg); 
+background-position : 0  33px}
+
+a.contact_in:hover {
+
+background-color : #efc200;
+background-image : url(menu/contact.jpg); 
+background-position : 0  33px ;}
+
+
+a.goodies {
+width : 88px; 
+display : block; 
+height : 33px;
+background-color : #efc200 ;
+background: url(menu/goodies.jpg); 
+background-position : 0 0}
+
+a.goodies:hover {
+color : #fff; 
+background-color : #efc200;
+background-image : url(menu/goodies.jpg); 
+background-position : 0 33px ;}
+
+a.goodies_in {
+width : 88px; 
+display : block; 
+height : 33px;
+background-color : #efc200 ;
+background: url(menu/goodies.jpg); 
+background-position : 0  33px}
+
+a.goodies_in:hover {
+color : #fff; 
+background-color : #efc200;
+background-image : url(menu/goodies.jpg); 
+background-position : 0  33px ;}
+
+a.liens {
+width : 82px;
+ display : block; 
+ height : 33px;
+background-color : #efc200 ;
+background: url(menu/liens.jpg); 
+background-position : 0 0}
+
+a.liens:hover {
+color : #fff; 
+text-decoration : none ; 
+background-color : #efc200;
+background-image : url(menu/liens.jpg); 
+background-position : 0  33px ;}
+
+a.liens_in {
+width : 82px;
+ display : block; 
+ height : 33px;
+background-color : #efc200 ;
+background: url(menu/liens.jpg); 
+background-position : 0  33px}
+
+a.liens_in:hover {
+color : #fff; 
+text-decoration : none ; 
+background-color : #efc200;
+background-image : url(menu/liens.jpg); 
+background-position : 0   33px ;}
+
+a.soundesign {
+width : 118px; 
+display : block;
+ height : 33px;
+background-color : #efc200 ;
+background: url(menu/soundesign.jpg); 
+background-position : 0  0}
+
+a.soundesign:hover {
+color : #fff; 
+background-color : #efc200;
+background-image : url(menu/soundesign.jpg); 
+background-position : 0   33px ;}
+
+a.soundesign_in {
+width : 118px; 
+display : block;
+ height : 33px;
+background-color : #efc200 ;
+background: url(menu/soundesign.jpg); 
+background-position : 0   33px}
+
+a.soundesign_in:hover {
+color : #fff; 
+background-color : #efc200;
+background-image : url(menu/soundesign.jpg); 
+background-position : 0   33px;}
+

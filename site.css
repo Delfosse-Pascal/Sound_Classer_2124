@@ -1,0 +1,196 @@
+
+body {
+margin : 10px; 
+padding : 0; 
+text-align : center; 
+background-color :#3366FF;
+font-family : verdana;
+font-size : 12px} 
+
+
+.conteneur {
+width: 700px; 
+background-color: #CCFF66; 
+margin-left: auto; 
+margin-right: auto; }
+  
+
+
+.barre {height : 13px}
+  
+.haut {
+width: 660px; 
+height: 200px; 
+background-color: #CrFF66; 
+margin-left: auto; 
+margin-right: auto; 
+  
+.intro_menu{
+width: auto; 
+background-color: #efc200; 
+margin-left: auto; 
+margin-right: auto;
+margin-top: 10px;
+text-align : left;
+color : #000; border-top : 1px solid #fff}
+
+
+  
+  
+.centre {  
+width: auto; 
+height: auto; 
+  background-color: #fff; 
+  margin-left: auto; 
+  margin-right: auto;
+  margin-top: 10px;
+  
+  html>body .centre{height : auto; min-height : 350px}
+  
+  .centre_gauche {
+float : left;
+width: auto; 
+ height: auto;
+background-color: #f77300;
+text-align : left; color : #000 } 
+  html>body .centre_gauche{height : auto; min-height : 400px}  
+    
+	
+	.centre_droite {
+  float : left;
+  width: auto; 
+ height: auto;
+  background-color:#7c8b00; 
+  margin-left : 10px;
+  text-align : left; } 
+   html>body .centre_droite{height : auto; min-height : auto;}   
+ 
+ 
+ 
+
+  
+  h1 {  font-size : 12px ; padding : 0 ; margin : 10px 0 4px 10px ; color : #000 ;}
+    h2 {font-size : 12px ;  margin : 10px 0 0 10px; text-align : left; padding : 0}
+   h3 {  font-size : 12px ; padding : 0 ; margin : 10px 0 4px 10px ; color : #000 ; width : 70%}
+     h4 {  font-size : 11px ; padding : 0 ; margin : 10px 0 4px 10px ; color : #F00FF ; width : 70%}
+  
+  
+  p {padding :0 ; margin : 2px 10px 0 10px}
+  .notop {padding :0 ; margin : 0 10px 0 10px}
+  .top {padding :0 ; margin : 5px 10px 0 10px}
+   .top2 {padding :0 ; margin : 5px 30px 0 50px}
+    .top_contact{padding :0 ; margin : 5px 10px 10px 10px ; font-weight : bold; color : #fff}
+  
+
+ 
+ .montages_001 {background-color : #fff ; margin :  10px 10px 0 10px ; font-size : 10px }
+.montages_002 {background-color : #fff ; border-top : 1px dotted #000;  margin :  0 10px 0 10px; font-size : 10px}
+ 
+
+
+
+
+
+a {color : #000; text-decoration : none; font-weight : bold}
+a:hover {color : #000; text-decoration : none; background-color : #fff}
+
+a.class1 {color : #000; text-decoration : none; padding : 4px; background-color : #fff}
+a.class1:hover {color : #fff; text-decoration : none ; background-color : #efc200}
+
+a.class2 {color : #efc200; text-decoration : none; background-color : #fff}
+a.class2:hover {color : #efc200; text-decoration : none ; background-color : #fff}
+
+a.class3 {color : #000; text-decoration : none; }
+a.class3:hover {color : #000; text-decoration : none ; background-color : #fff}
+
+a.class4 {color : #000; text-decoration : none; font-weight : normal}
+a.class4:hover {color : orange; text-decoration : none ;}
+
+a.class5 {color : #000; text-decoration : none; font-size : 10px; }
+a.class5:hover {color :orange; text-decoration : none ;}
+
+a.actif {color : #fff; text-decoration : none; padding : 4px; background-color : #efc200}
+a.actif:hover {color : #fff; text-decoration : none ; background-color : #efc200}
+
+a.class6 {color : orange; text-decoration : none; font-size : 10px; background-color : #fff}
+a.class6:hover {color : #ccc; text-decoration : none ;}
+
+
+a.class7 {color : #000; text-decoration : none; font-weight : normal}
+a.class7:hover {color : #000; text-decoration : none ;background-color : #FFF}
+
+
+.contour {width : 680px ;  background-color : #fff; margin-right : auto; 
+margin-left : auto; border-top: 1px solid #fff; margin-top : 0}
+
+
+.signature {font-size : 10px; margin-top :5px; height : 20px ; }
+
+.signature a{font-weight : normal ; }
+.signature a:hover {text-decoration : underline }
+
+
+.spacer {
+clear : both; height : 10px ; line-height : 10px}
+
+
+.spacer2 {
+clear : both; height : 10px ; line-height : 10px; background-color : #fff; margin-top : 10px}
+
+
+
+.rapide {float : right}
+
+.blanc {color : #f77200}
+
+.image {float : right ; margin-right : 20px; margin-left : 10px ; border : 0}
+.image2 {float : right ; margin-right : 10px; margin-left : 10px; border : 0}
+
+.ok {border : 0}
+
+.google {width : 160px ; height : 600px; background-color : transparent ; margin-left : 10px ; margin-top : 10px}
+.prizee {margin-left : 8px;  margin-top : 10px ; }
+.prizee2 {margin-left : 8px;  margin-top : 20px ; }
+
+
+       table {font-size : 10px ; margin : 10px 0 0 10px ; padding : 5px;  text-align : left; width : 390px}
+          tr {}
+          td{}
+		  .test0 {background-color : transparent;  border : none; font-weight : bold}
+         .test1 {background-color : #eef ;}
+         .test2 {background-color : transparent; border : 1px solid #fff; }
+         .test3 {background-color : transparent; border : none; padding-right : 2px}
+        
+	 .test4 {background-color : transparent; }
+	 
+	 
+	 
+	 .tablepass{
+	
+	 font-size : 10px ;
+	  margin :10px 0 0 0; 
+	  padding : 0;  
+	  text-align : center;
+	   width : 200px ; }
+	   
+
+	   
+	   .poussepass {margin : 30px 0 30px 50px ;  }
+	   
+	   
+	   form1 {margin-bottom : 10px; }
+
+select {background-color : #fff ;  margin : 10px ;}
+
+input { margin : 10px ; padding : 0}
+	   
+
+		 
+		 
+		 .menu_montages {margin-top : 10px}
+.float_droite {float : right;  margin-right : 20px ; margin-top : 15px; border : 0}
+
+.jules {border : 0; background-color : transparent;  }
+.allopass {border : 3px solid #fff; margin-left : 10px ; margin-top : 10px ; width : 120px ; height : 240px ; background-color : #fff}
+
+.kits_graphiques {border : 0; background-color : transparent; margin-top : 10px ;}
